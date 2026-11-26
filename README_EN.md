@@ -172,22 +172,6 @@ Also available: slider adjustments for selected properties, batch effect paste (
 - **AE-style color picker** — swatches, hue bar, new/current preview, RGB / HSB / hex fields, magnifier eyedropper. Used by the fill/stroke panel and by any color parameter in the slider panel.
 - **Bilingual UI** — Chinese / English out of the box; strings and command/effect name mappings live in an editable `translations.json`, so another language can be added without a rebuild.
 - **Panels** — confirm / cancel keys are configurable; middle-drag moves any panel; `Esc`, right-click, or a click outside closes it; there is an optional close-on-mouse-leave mode.
-- **Script UI host** — before running any script, the plugin injects `$.global.DALIMAO_CTX` (cursor position, screen, plugin directory) and removes it afterwards, so your own ScriptUI panels can open at the cursor.
-
-## Configuration
-
-All configuration is JSON next to the `.aex`:
-
-| File | Contents |
-|---|---|
-| `hotbox_config.json` | colors, layout distances, keys, search tab order/visibility, per-panel state |
-| `hotbox_1.json … hotbox_4.json` | the 8 sector bindings and hotkeys per hotbox, for all four variants |
-| `favorites.json` | pinned search entries |
-| `favor_tool.json` | favorites tool entries and their letter keys |
-| `translations.json` | UI strings and name mappings |
-
-Changes to JSON files require an AE restart; script files do not.
-
 ## License / feedback
 
 This is a personal tool published as-is. Bug reports and feature requests are welcome through GitHub issues.
