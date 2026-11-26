@@ -32,8 +32,3 @@ After Effects 径向热盒快捷键插件：4 个独立热盒、每个 8 个扇�
 ```powershell
 Get-FileHash .\DalimaoShortcuts_v1.4.5.zip -Algorithm SHA256
 ```
-
-## 说明
-
-- 源码私有，本仓库仅分发编译产物（`.aex` + 脚本资源 + 配置）
-- 问题反馈请开 Issue
