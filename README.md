@@ -1,5 +1,9 @@
 # 大狸猫快捷键 · Dalimao ShortCuts
 
+<p>
+  <b>中文</b> ｜ <a href="README_EN.md">English</a>
+</p>
+
 After Effects 径向热盒快捷键插件：4 个独立热盒、每个 8 个扇区，可绑定脚本 / 效果 / 动画预设 / AE 自带操作，外加搜索菜单、对齐、绑定、时间偏移等工具。
 
 ## 下载
